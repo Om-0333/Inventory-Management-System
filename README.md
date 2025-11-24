@@ -88,5 +88,5 @@ Contact
 
 For any questions or feedback, feel free to contact me:
 
-Email: your-nikampratik2989@gmail.com
-GitHub: [https://github.com/nikampratik9096]
+Email: your-omjs.satara19.1.4@gmail.com
+GitHub: [https://github.com/om-0333]
